@@ -38,28 +38,77 @@
 
 나아가 프로젝트의 경험이 새로운 참여와 협업으로 이어지는 지속 가능한 연결을 만들어갑니다.
 
+## 📱 Service Screens
+
 <div align="center">
 
+### 프로젝트 우당탕탕 서비스 화면
 
+지도에서 프로젝트를 찾고, 참여를 신청하고,  
+새로운 프로젝트를 의뢰하는 주요 흐름을 소개합니다.
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/screens-hero.png" alt="프로젝트 우당탕탕 서비스 화면" width="100%"/>
 
 </div>
 
 <br/>
 
-## 🎬 Service Demo
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-map.png" alt="지도 기반 프로젝트 탐색" width="240"/>
+      <br/><br/>
+      <b>① 지도에서 프로젝트 탐색</b>
+      <br/>
+      진행중·완료 프로젝트를 지도 위 핀으로 확인하고, 선택한 프로젝트의 위치·기간·참여 인원을 봅니다.
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-breath.png" alt="공간의 숨결" width="240"/>
+      <br/><br/>
+      <b>② 공간의 숨결</b>
+      <br/>
+      완료된 프로젝트 공간의 인원·움직임·소음·조도 데이터를 바탕으로 현재 공간의 활성도를 보여줍니다.
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-list.png" alt="참여 모집" width="240"/>
+      <br/><br/>
+      <b>③ 참여 모집</b>
+      <br/>
+      모집 중인 프로젝트를 카드로 모아 보고, 유형과 규모를 비교해 참여할 프로젝트를 고릅니다.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-detail.png" alt="프로젝트 상세" width="240"/>
+      <br/><br/>
+      <b>④ 프로젝트 상세</b>
+      <br/>
+      프로젝트 소개, 공간 정보, 승인 인원과 모집 현황을 한 화면에서 확인합니다.
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-apply.png" alt="프로젝트 참여 신청" width="240"/>
+      <br/><br/>
+      <b>⑤ 참여 신청</b>
+      <br/>
+      참여자 정보를 입력해 신청하면 운영팀이 확인한 뒤 승인 여부를 안내합니다.
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-request.png" alt="프로젝트 의뢰" width="240"/>
+      <br/><br/>
+      <b>⑥ 프로젝트 의뢰</b>
+      <br/>
+      바꾸고 싶은 공간의 주소·유형·규모와 원하는 방향을 남기면 운영팀이 확인 후 연락합니다.
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
-### 프로젝트 우당탕탕 서비스 시연
-
-프로젝트 탐색부터 의뢰 및 참여 신청,  
-관리자 기능까지 서비스의 주요 흐름을 소개합니다.
-
-<br/>
+<sub>화면에 표시된 프로젝트 정보는 예시 데이터입니다.</sub>
 
 </div>
-<video src="https://github.com/user-attachments/assets/95114383-8c61-4d77-898d-eccee14ad707" width="85%" controls></video>
-
 
 <br/>
 
