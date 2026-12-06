@@ -1,238 +1,144 @@
-
 <div align="center">
 
+# 프로젝트 우당탕탕
 
-# 🏡 프로젝트 우당탕탕
+**프로젝트의 시작부터 기록까지, 함께 만들어가는 연결의 공간**
 
-### 프로젝트의 시작부터 기록까지, 함께 만들어가는 연결의 공간
+지역 곳곳의 프로젝트를 지도에서 발견하고, 새로운 의뢰와 참여를 통해 함께 성장하는 프로젝트 플랫폼이에요.
 
-**"하나의 프로젝트가 끝나도, 우리의 이야기는 계속됩니다."**
+[서비스 바로가기](https://studio.udtt.org) &nbsp;·&nbsp; [프론트엔드](https://github.com/studio-udtt/studio-udtt-frontend) &nbsp;·&nbsp; [백엔드](https://github.com/studio-udtt/studio-udtt-backend) &nbsp;·&nbsp; [하드웨어](https://github.com/studio-udtt/studio-udtt-hardware) &nbsp;·&nbsp; [프로토타입](https://github.com/studio-udtt/studio-udtt-prototype)
 
-지역 곳곳의 프로젝트를 지도에서 발견하고,  
-새로운 의뢰와 참여를 통해 함께 성장하는 프로젝트 플랫폼
+<br>
 
-<br/>
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/map.webp" width="100%" alt="프로젝트 우당탕탕 첫 화면. 전국 지도 위에 진행 중인 프로젝트 다섯 곳이 핀으로 표시되어 있고, 오른쪽에 선택한 골목 책방 리모델링의 위치, 기간, 참여 인원과 참여 신청 버튼이 보인다">
 
-![Service](https://img.shields.io/badge/Service-Project_Platform-4F9D87?style=flat-square)
-![Platform](https://img.shields.io/badge/Platform-Web-4285F4?style=flat-square)
-![Map](https://img.shields.io/badge/Map-Based-03C75A?style=flat-square)
+<br>
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Naver Maps](https://img.shields.io/badge/Naver%20Maps-03C75A?style=for-the-badge&logo=naver&logoColor=white)
+
+스튜디오 우당탕탕 · 지도 기반 프로젝트 아카이빙 및 협업 플랫폼
 
 </div>
 
-<br/>
+<br>
 
----
+## 왜 만들었나요
 
-## 🌱 About 프로젝트 우당탕탕
-### 의뢰 → 모집 → 실행 → 기록 → 확산
+스튜디오 우당탕탕은 다양한 사람들과 함께 지역과 공간의 문제를 해결하는 프로젝트를 진행해 왔어요. 하지만 프로젝트가 끝난 뒤 그 과정과 경험을 공유하거나 새로운 협업으로 이어갈 공간이 없었고, 새로 참여하려는 사람과 의뢰하려는 사람이 스튜디오의 활동을 접하기 어려웠어요.
 
-**프로젝트의 경험이 다음 만남으로 이어질 수 있도록.**
+| 불편한 점 | 프로젝트 우당탕탕의 방법 |
+| --- | --- |
+| 끝난 프로젝트의 과정과 결과를 볼 곳이 없음 | 완료된 프로젝트의 위치와 과정, 결과를 지도 위에 기록해요 |
+| 어떤 프로젝트가 어디서 진행 중인지 알기 어려움 | 지역별 프로젝트의 위치와 진행 상태를 지도에서 한눈에 봐요 |
+| 참여하고 싶어도 신청 경로가 불분명함 | 모집 중인 프로젝트를 모아 보고 바로 참여를 신청해요 |
+| 공간을 바꾸고 싶어도 의뢰할 방법이 없음 | 공간의 주소, 유형, 규모를 남기면 운영팀이 확인 후 연락해요 |
 
-스튜디오 우당탕탕은 다양한 사람들과 함께 지역과 공간의 문제를 해결하는 프로젝트를 진행해 왔습니다.
+<br>
 
-하지만 프로젝트가 종료된 이후 그 과정과 경험을 공유하거나 새로운 협업으로 연결할 공간이 부족했고, 새로운 참여자와 의뢰자가 스튜디오의 활동을 쉽게 접하기 어려웠습니다.
+## 지도에서 프로젝트 찾기
 
-**프로젝트 우당탕탕**은 이러한 문제를 해결하기 위해 탄생한 **지도 기반 프로젝트 아카이빙 및 협업 플랫폼**입니다.
-
-완료된 프로젝트의 위치와 과정, 결과를 지도 위에 기록하고, 사용자는 지역별 프로젝트를 탐색하여 참여하거나 새로운 프로젝트를 의뢰할 수 있습니다.
-
-나아가 프로젝트의 경험이 새로운 참여와 협업으로 이어지는 지속 가능한 연결을 만들어갑니다.
-
-## 📱 Service Screens
+진행중, 완료, 전체로 나누어 전국의 프로젝트를 지도 위 핀으로 확인해요. 핀을 누르면 오른쪽에 프로젝트의 위치, 기간, 참여 인원, 모집 진행 상태가 나오고 그 자리에서 참여를 신청할 수 있어요.
 
 <div align="center">
-
-### 프로젝트 우당탕탕 서비스 화면
-
-지도에서 프로젝트를 찾고, 참여를 신청하고,  
-새로운 프로젝트를 의뢰하는 주요 흐름을 소개합니다.
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/screens-hero.png" alt="프로젝트 우당탕탕 서비스 화면" width="100%"/>
-
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/map.webp" width="820" alt="지도의 진행중 필터에서 서울 성북구 핀을 선택한 화면. 오른쪽 패널에 골목 책방 리모델링의 위치와 기간, 참여 8명, 모집 진행 상태가 나온다">
 </div>
 
-<br/>
+## 공간의 숨결
 
-<table width="100%">
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-map.png" alt="지도 기반 프로젝트 탐색" width="240"/>
-      <br/><br/>
-      <b>① 지도에서 프로젝트 탐색</b>
-      <br/>
-      진행중·완료 프로젝트를 지도 위 핀으로 확인하고, 선택한 프로젝트의 위치·기간·참여 인원을 봅니다.
-    </td>
-    <td align="center" valign="top" width="33%">
-      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-breath.png" alt="공간의 숨결" width="240"/>
-      <br/><br/>
-      <b>② 공간의 숨결</b>
-      <br/>
-      완료된 프로젝트 공간의 인원·움직임·소음·조도 데이터를 바탕으로 현재 공간의 활성도를 보여줍니다.
-    </td>
-    <td align="center" valign="top" width="33%">
-      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-list.png" alt="참여 모집" width="240"/>
-      <br/><br/>
-      <b>③ 참여 모집</b>
-      <br/>
-      모집 중인 프로젝트를 카드로 모아 보고, 유형과 규모를 비교해 참여할 프로젝트를 고릅니다.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-detail.png" alt="프로젝트 상세" width="240"/>
-      <br/><br/>
-      <b>④ 프로젝트 상세</b>
-      <br/>
-      프로젝트 소개, 공간 정보, 승인 인원과 모집 현황을 한 화면에서 확인합니다.
-    </td>
-    <td align="center" valign="top" width="33%">
-      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-apply.png" alt="프로젝트 참여 신청" width="240"/>
-      <br/><br/>
-      <b>⑤ 참여 신청</b>
-      <br/>
-      참여자 정보를 입력해 신청하면 운영팀이 확인한 뒤 승인 여부를 안내합니다.
-    </td>
-    <td align="center" valign="top" width="33%">
-      <img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/images/phone-request.png" alt="프로젝트 의뢰" width="240"/>
-      <br/><br/>
-      <b>⑥ 프로젝트 의뢰</b>
-      <br/>
-      바꾸고 싶은 공간의 주소·유형·규모와 원하는 방향을 남기면 운영팀이 확인 후 연락합니다.
-    </td>
-  </tr>
-</table>
+완료된 프로젝트를 선택하면 그 공간에 쌓인 인원, 움직임, 소음, 조도 데이터를 바탕으로 현재 공간의 활성도를 0부터 100까지의 지수로 보여줘요. 프로젝트가 끝난 뒤에도 공간이 어떻게 쓰이는지 이어서 볼 수 있어요.
 
 <div align="center">
-
-<sub>화면에 표시된 프로젝트 정보는 예시 데이터입니다.</sub>
-
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/breath.webp" width="820" alt="지도의 완료 필터에서 중구 핀을 선택한 화면. 오른쪽에 공간의 숨결 패널이 열리고 공간의 숨결 지수 72, 현재 인원, 누적 방문자 수가 나온다">
 </div>
 
-<br/>
+## 참여 모집
 
-## ✨ Key Features
+모집 중인 프로젝트를 카드로 모아 보고, 프로젝트 유형과 공간 규모를 비교해 참여할 프로젝트를 골라요. 카드를 누르면 프로젝트 소개, 공간 정보, 승인 인원과 모집 현황이 한 화면에 나와요.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/list.webp" width="820" alt="의뢰 및 참여 모집 페이지의 참여 모집 탭. 골목 책방 리모델링, 옥상 정원 조성, 청년 작업실 리뉴얼 카드가 지역, 유형, 규모와 함께 나열되어 있다">
+<br><br>
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/detail.webp" width="820" alt="골목 책방 리모델링 상세 화면. 프로젝트 소개와 공간 정보가 왼쪽에, 승인 인원 8명 대 12명과 참여 신청 버튼이 오른쪽에 있다">
+</div>
+
+## 참여 신청
+
+참여자의 이름, 연락처, 이메일, 직업과 신청 사유를 입력해 신청하면 운영팀이 내용을 확인한 뒤 승인 여부를 안내해요.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/apply.webp" width="820" alt="프로젝트 참여 신청 화면. 왼쪽에 신청할 프로젝트 정보가, 오른쪽에 이름, 연락처, 이메일, 직업, 신청 사유 입력란과 문자 안내 동의 체크박스가 있다">
+</div>
+
+## 프로젝트 의뢰
+
+바꾸고 싶은 공간의 주소, 프로젝트 유형, 규모, 희망 시작일과 원하는 방향을 남겨요. 접수된 의뢰는 운영팀 검토를 거쳐 프로젝트로 등록되고, 승인되면 참여자를 모집해요.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/request.webp" width="820" alt="프로젝트 의뢰하기 화면. 이름, 연락처, 지역, 공간 주소 입력란이 왼쪽에, 의뢰서 접수, 운영팀 검토, 프로젝트 등록의 세 단계가 오른쪽에 있다">
+</div>
+
+<div align="center">
+<sub>화면에 표시된 프로젝트 정보는 예시 데이터예요.</sub>
+</div>
+
+<br>
+
+## 주요 기능
 
 | 기능 | 설명 |
-|:---|:---|
-| 🗺️ **지도 기반 프로젝트 탐색** | 네이버 지도를 통해 지역별 프로젝트 위치와 진행 상태를 시각화합니다. |
-| 📂 **프로젝트 아카이빙** | 프로젝트의 진행 과정과 결과를 기록하고 공유합니다. |
-| 🙋 **프로젝트 참여 모집** | 모집 중인 프로젝트를 확인하고 참여 신청을 진행합니다. |
-| 📝 **프로젝트 의뢰** | 프로젝트 위치, 유형, 규모 등을 입력해 새로운 프로젝트를 의뢰합니다. |
-| 🔐 **관리자 통합 관리** | 프로젝트 등록, 의뢰 및 참여 신청 승인과 반려를 관리합니다. |
-| 💬 **문자 알림 서비스** | 프로젝트 운영과 관련된 안내 문자를 발송합니다. |
-| 📊 **콘텐츠 및 통계 관리** | 프로젝트 관련 콘텐츠와 운영 통계를 관리합니다. |
+| --- | --- |
+| 지도 기반 프로젝트 탐색 | 네이버 지도로 지역별 프로젝트 위치와 진행 상태를 보여줘요 |
+| 프로젝트 아카이빙 | 프로젝트의 진행 과정과 결과를 기록하고 공유해요 |
+| 프로젝트 참여 모집 | 모집 중인 프로젝트를 확인하고 참여를 신청해요 |
+| 프로젝트 의뢰 | 프로젝트 위치, 유형, 규모를 입력해 새 프로젝트를 의뢰해요 |
+| 관리자 통합 관리 | 프로젝트 등록, 의뢰와 참여 신청의 승인과 반려를 관리해요 |
+| 문자 알림 | 프로젝트 운영과 관련된 안내 문자를 보내요 |
+| 콘텐츠 및 통계 관리 | 프로젝트 관련 콘텐츠와 운영 통계를 관리해요 |
 
-<br/>
+<br>
 
-## 🛠 Tech Stack
+## 기술 스택
 
-<div align="center">
+| 영역 | 사용 기술 |
+| --- | --- |
+| 프론트엔드 | React, JavaScript, Vite, React Router, Axios, 네이버 지도 API |
+| 백엔드 | Java 25, Spring Boot, Spring Security, Spring Data JPA, JWT, Swagger |
+| 데이터베이스와 인프라 | PostgreSQL, Docker, GitHub Actions, Gradle |
+| 외부 서비스 | 네이버 지도, CoolSMS, Jsoup |
 
-### Frontend
+<br>
 
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white"/>
-<img src="https://img.shields.io/badge/Naver_Maps_API-03C75A?style=flat-square&logo=naver&logoColor=white"/>
+## 저장소
 
-### Backend
+| 저장소 | 설명 |
+| --- | --- |
+| [studio-udtt-frontend](https://github.com/studio-udtt/studio-udtt-frontend) | 사용자 및 관리자 웹 인터페이스 |
+| [studio-udtt-backend](https://github.com/studio-udtt/studio-udtt-backend) | 프로젝트, 의뢰, 참여 및 관리자 API |
+| [studio-udtt-hardware](https://github.com/studio-udtt/studio-udtt-hardware) | 하드웨어 개발 |
+| [studio-udtt-prototype](https://github.com/studio-udtt/studio-udtt-prototype) | 초기 프로토타입 |
 
-<img src="https://img.shields.io/badge/Java_25-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
+<br>
 
-### Database & Infrastructure
+## 팀
 
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white"/>
-
-### External Services
-
-<img src="https://img.shields.io/badge/Naver_Maps-03C75A?style=flat-square&logo=naver&logoColor=white"/>
-<img src="https://img.shields.io/badge/CoolSMS-3975F6?style=flat-square"/>
-<img src="https://img.shields.io/badge/Jsoup-555555?style=flat-square"/>
-
-</div>
-
-<br/>
-
-
-## 📂 Repositories
-
-| Repository | Description |
-|:---|:---|
-| [Frontend](https://github.com/studio-udtt/studio-udtt-frontend) | 사용자 및 관리자 웹 인터페이스 |
-| [Backend](https://github.com/studio-udtt/studio-udtt-backend) | 프로젝트, 의뢰, 참여 및 관리자 API |
-| [Hardware](https://github.com/studio-udtt/studio-udtt-hardware) | 하드웨어 개발 |
-| [Prototype](https://github.com/studio-udtt/studio-udtt-prototype) | 초기 프로토타입 |
-
-
-<br/>
-
-
-## 👥 Our Team
+| 역할 | GitHub |
+| --- | --- |
+| 팀장 · 백엔드 · 프론트엔드 | [@chae-ring](https://github.com/chae-ring) |
+| 프론트엔드 | [@gaepodongmin](https://github.com/gaepodongmin) |
+| 백엔드 | [@Novice-Dev-Robin](https://github.com/Novice-Dev-Robin) |
+| 하드웨어 | [@wjs1wn](https://github.com/wjs1wn) |
 
 <div align="center">
 
-### Team Studio UDTT
+<br>
 
-**함께 고민하고, 함께 만들고, 함께 성장합니다.**
+**함께한 경험이 쌓여, 또 다른 시작으로 이어져요.**
 
-<br/>
-
-<table>
-  <tr>
-    <th align="center">Role</th>
-    <th align="center">GitHub</th>
-  </tr>
-  <tr>
-    <td align="center">Team Lead · Backend · Frontend</td>
-    <td align="center">
-      <a href="https://github.com/chae-ring">@chae-ring</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">Frontend</td>
-    <td align="center">
-      <a href="https://github.com/gaepodongmin">@gaepodongmin</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">Backend</td>
-    <td align="center">
-      <a href="https://github.com/Novice-Dev-Robin">@Novice-Dev-Robin</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">Hardware</td>
-    <td align="center">
-      <a href="https://github.com/wjs1wn">@wjs1wn</a>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-
-<br/>
-
----
-
-<div align="center">
-
-### 🏡 프로젝트 우당탕탕
-
-**함께한 경험이 쌓여, 또 다른 시작으로 이어집니다.**
-
-Made by **Team Studio UDTT**
+Made by Team Studio UDTT
 
 </div>
