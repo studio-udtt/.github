@@ -44,34 +44,18 @@
 
 진행중, 완료, 전체로 나누어 전국의 프로젝트를 지도 위 핀으로 확인해요. 핀을 누르면 오른쪽에 프로젝트의 위치, 기간, 참여 인원, 모집 진행 상태가 나오고 그 자리에서 참여를 신청할 수 있어요.
 
+완료된 프로젝트를 고르면 공간의 숨결 패널이 열려요. 그 공간에 쌓인 인원, 움직임, 소음, 조도 데이터를 바탕으로 현재 공간의 활성도를 0부터 100까지의 지수로 보여줘서, 프로젝트가 끝난 뒤에도 공간이 어떻게 쓰이는지 이어서 볼 수 있어요.
+
 <div align="center">
-<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/map.webp" width="820" alt="지도의 진행중 필터에서 서울 성북구 핀을 선택한 화면. 오른쪽 패널에 골목 책방 리모델링의 위치와 기간, 참여 8명, 모집 진행 상태가 나온다">
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/explore.webp" width="820" alt="지도에서 진행중 핀을 차례로 눌러 골목 책방 리모델링, 옥상 정원 조성, 청년 작업실 리뉴얼의 정보가 오른쪽 패널에 바뀌어 나온다. 이어서 완료 필터를 누르고 핀을 선택하면 공간의 숨결 패널이 열리며 지수 72와 현재 인원이 보인다">
 </div>
 
-## 공간의 숨결
+## 참여 모집과 신청
 
-완료된 프로젝트를 선택하면 그 공간에 쌓인 인원, 움직임, 소음, 조도 데이터를 바탕으로 현재 공간의 활성도를 0부터 100까지의 지수로 보여줘요. 프로젝트가 끝난 뒤에도 공간이 어떻게 쓰이는지 이어서 볼 수 있어요.
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/breath.webp" width="820" alt="지도의 완료 필터에서 중구 핀을 선택한 화면. 오른쪽에 공간의 숨결 패널이 열리고 공간의 숨결 지수 72, 현재 인원, 누적 방문자 수가 나온다">
-</div>
-
-## 참여 모집
-
-모집 중인 프로젝트를 카드로 모아 보고, 프로젝트 유형과 공간 규모를 비교해 참여할 프로젝트를 골라요. 카드를 누르면 프로젝트 소개, 공간 정보, 승인 인원과 모집 현황이 한 화면에 나와요.
+모집 중인 프로젝트를 카드로 모아 보고, 프로젝트 유형과 공간 규모를 비교해 참여할 프로젝트를 골라요. 상세 화면에서 프로젝트 소개, 공간 정보, 승인 인원과 모집 현황을 확인하고 참여자 정보와 신청 사유를 입력해 신청하면, 운영팀이 내용을 확인한 뒤 승인 여부를 안내해요.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/list.webp" width="820" alt="의뢰 및 참여 모집 페이지의 참여 모집 탭. 골목 책방 리모델링, 옥상 정원 조성, 청년 작업실 리뉴얼 카드가 지역, 유형, 규모와 함께 나열되어 있다">
-<br><br>
-<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/detail.webp" width="820" alt="골목 책방 리모델링 상세 화면. 프로젝트 소개와 공간 정보가 왼쪽에, 승인 인원 8명 대 12명과 참여 신청 버튼이 오른쪽에 있다">
-</div>
-
-## 참여 신청
-
-참여자의 이름, 연락처, 이메일, 직업과 신청 사유를 입력해 신청하면 운영팀이 내용을 확인한 뒤 승인 여부를 안내해요.
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/apply.webp" width="820" alt="프로젝트 참여 신청 화면. 왼쪽에 신청할 프로젝트 정보가, 오른쪽에 이름, 연락처, 이메일, 직업, 신청 사유 입력란과 문자 안내 동의 체크박스가 있다">
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/join.webp" width="820" alt="참여 모집 탭에서 골목 책방 리모델링 카드를 눌러 상세 화면으로 들어가 소개와 공간 정보를 아래로 훑어본다. 참여 신청 버튼을 누르고 이름, 연락처, 이메일, 신청 사유를 차례로 입력한다">
 </div>
 
 ## 프로젝트 의뢰
@@ -79,11 +63,11 @@
 바꾸고 싶은 공간의 주소, 프로젝트 유형, 규모, 희망 시작일과 원하는 방향을 남겨요. 접수된 의뢰는 운영팀 검토를 거쳐 프로젝트로 등록되고, 승인되면 참여자를 모집해요.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/request.webp" width="820" alt="프로젝트 의뢰하기 화면. 이름, 연락처, 지역, 공간 주소 입력란이 왼쪽에, 의뢰서 접수, 운영팀 검토, 프로젝트 등록의 세 단계가 오른쪽에 있다">
+<img src="https://raw.githubusercontent.com/studio-udtt/.github/main/profile/assets/request.webp" width="820" alt="의뢰하기 탭에서 이름, 연락처, 시군구, 공간 주소를 입력하고 프로젝트 유형으로 폐자재 활용을 고른 뒤 공간 규모와 설명을 작성한다">
 </div>
 
 <div align="center">
-<sub>화면에 표시된 프로젝트 정보는 예시 데이터예요.</sub>
+<sub>영상과 화면에 표시된 프로젝트 정보는 예시 데이터예요.</sub>
 </div>
 
 <br>
